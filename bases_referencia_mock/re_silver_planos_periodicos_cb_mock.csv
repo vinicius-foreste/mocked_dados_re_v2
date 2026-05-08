@@ -1,0 +1,8 @@
+dt,competencia,id_conta_olx,nome_da_conta,canal,coordenador_conta,estado_conta,cidade_conta,tamanho,package_name,status_recorrente,mes_churn,valor_mensal,advertiser_industry
+2026-04-30,2025-01-01,P900,Periodic Plus,Inside,Coord_SP,SP,São Paulo,Pequeno,Recorrente,Novo,,300,Real Estate
+2026-04-30,2025-02-01,P900,Periodic Plus,Inside,Coord_SP,SP,São Paulo,Pequeno,Recorrente,Ativo,,300,Real Estate
+2026-04-30,2025-03-01,P900,Periodic Plus,Inside,Coord_SP,SP,São Paulo,Pequeno,Recorrente,Ativo,,300,Real Estate
+2026-04-30,2025-01-01,P901,Periodic Broker,Inside,Coord_RJ,RJ,Rio de Janeiro,Pequeno,Recorrente,Novo,,180,Broker
+2026-04-30,2025-02-01,P901,Periodic Broker,Inside,Coord_RJ,RJ,Rio de Janeiro,Pequeno,Recorrente,Churn,2025-02-01,180,Broker
+2026-04-30,2025-02-01,A100,Alpha Realty,Field,Coord_SP,SP,São Paulo,Grande,Prime,Ativo,,220,Real Estate
+2026-04-30,2025-03-01,A300,Gamma Dev,Inside,Coord_MG,MG,Belo Horizonte,Pequeno,Growth,Ativo,,90,Development
